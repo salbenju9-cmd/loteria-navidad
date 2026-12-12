@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gordo de Navidad: histórico y comprobador</title>
+<meta name="claude:search" content="Herramienta que analiza todos los primeros premios del Sorteo de Navidad de la Lotería Nacional desde 1812. Muestra terminaciones, últimas cifras repetidas, números que han tocado dos veces, capicúas, cifras por posición y suma de cifras, comprueba un número de 5 cifras y genera números con condiciones. Estilo de instrumento de precisión con números tipo décimo.">
+<script id="datos" type="application/json">[[1812,"03604"],[1813,"08553"],[1814,"23892"],[1815,"33466"],[1816,"34503"],[1817,"32026"],[1818,"08705"],[1819,"15389"],[1820,"02457"],[1821,"08364"],[1822,"09311"],[1823,"01879"],[1824,"02124"],[1825,"09275"],[1826,"14544"],[1827,"06835"],[1828,"00523"],[1829,"02127"],[1830,"02652"],[1831,"01490"],[1832,"08318"],[1833,"07589"],[1834,"09703"],[1835,"07175"],[1836,"07102"],[1837,"10998"],[1837,"03616"],[1838,"06094"],[1839,"01833"],[1840,"01660"],[1841,"06585"],[1842,"05228"],[1843,"09975"],[1844,"07312"],[1845,"13046"],[1846,"04457"],[1847,"13656"],[1848,"01474"],[1849,"12724"],[1850,"12223"],[1851,"12105"],[1852,"11528"],[1853,"16673"],[1854,"14938"],[1855,"15406"],[1856,"13094"],[1857,"02147"],[1858,"12085"],[1859,"18400"],[1860,"20563"],[1861,"23033"],[1862,"04036"],[1863,"03224"],[1864,"18968"],[1865,"01603"],[1866,"00615"],[1867,"14985"],[1868,"04385"],[1869,"18875"],[1870,"09914"],[1871,"09457"],[1872,"16374"],[1873,"10014"],[1874,"09452"],[1875,"07932"],[1876,"21690"],[1877,"12797"],[1878,"06157"],[1879,"25018"],[1880,"35999"],[1881,"17057"],[1882,"06679"],[1883,"38608"],[1884,"14292"],[1885,"45488"],[1886,"06695"],[1887,"24566"],[1888,"04211"],[1889,"45400"],[1890,"15020"],[1891,"33558"],[1892,"40297"],[1893,"31892"],[1894,"08653"],[1895,"25444"],[1896,"08669"],[1897,"13515"],[1898,"52761"],[1899,"12515"],[1900,"26285"],[1901,"30565"],[1902,"28038"],[1903,"20297"],[1904,"15162"],[1905,"32865"],[1906,"34746"],[1907,"02048"],[1908,"35819"],[1909,"24056"],[1910,"22101"],[1911,"03884"],[1912,"10644"],[1913,"18073"],[1914,"50047"],[1915,"48685"],[1916,"19158"],[1917,"02091"],[1918,"05605"],[1919,"53452"],[1920,"09053"],[1921,"28876"],[1922,"46460"],[1923,"18398"],[1924,"15770"],[1925,"11519"],[1926,"17229"],[1927,"10123"],[1928,"06692"],[1929,"53453"],[1930,"24630"],[1931,"24717"],[1932,"29757"],[1933,"07139"],[1934,"02686"],[1935,"25888"],[1936,"05287"],[1937,"01165"],[1938,"22655"],[1938,"36758"],[1939,"13093"],[1940,"43944"],[1941,"58856"],[1942,"09029"],[1943,"34545"],[1944,"33037"],[1945,"42587"],[1946,"45590"],[1947,"35920"],[1948,"26664"],[1949,"55666"],[1950,"45749"],[1951,"02704"],[1952,"25766"],[1953,"03270"],[1954,"53584"],[1955,"50580"],[1956,"15640"],[1957,"53414"],[1958,"33704"],[1959,"36600"],[1960,"02365"],[1961,"24964"],[1962,"00675"],[1963,"19936"],[1964,"20426"],[1965,"49873"],[1966,"48677"],[1967,"43758"],[1968,"57150"],[1969,"59536"],[1970,"19381"],[1971,"23238"],[1972,"42435"],[1973,"34739"],[1974,"12176"],[1975,"47107"],[1976,"49764"],[1977,"34571"],[1978,"15640"],[1979,"40286"],[1980,"60076"],[1981,"23786"],[1982,"21515"],[1983,"53288"],[1984,"50076"],[1985,"63369"],[1986,"03772"],[1987,"20064"],[1988,"21583"],[1989,"61714"],[1990,"32522"],[1991,"47996"],[1992,"31466"],[1993,"47884"],[1994,"49595"],[1995,"45495"],[1996,"56169"],[1997,"43728"],[1998,"21856"],[1999,"65379"],[2000,"49740"],[2001,"18795"],[2002,"08103"],[2003,"42473"],[2004,"54600"],[2005,"20085"],[2006,"20297"],[2007,"06381"],[2008,"32365"],[2009,"78294"],[2010,"79250"],[2011,"58268"],[2012,"76058"],[2013,"62246"],[2014,"13437"],[2015,"79140"],[2016,"66513"],[2017,"71198"],[2018,"03347"],[2019,"26590"],[2020,"72897"],[2021,"86148"],[2022,"05490"],[2023,"88008"],[2024,"72480"],[2025,"79432"]]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#fff,#1e2023);--ink:light-dark(#111214,#eceef1);--mut:light-dark(#5d6168,#9aa0a8);--line:light-dark(#d3d5d9,#2e3136);--acc:#d4002a;--bar:light-dark(#2b2e33,#c9ccd2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+h2{font-size:24px;font-weight:500;line-height:1.1;margin:0 0 .5em}h3{font-size:17px;font-weight:500;line-height:1.2;margin:0 0 .5em}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}.mut{color:var(--mut);font-size:14px}
+.num{display:inline-flex;align-items:center;justify-content:center;min-width:76px;height:34px;padding:0 10px;margin:2px;border-radius:6px;border:2px solid var(--line);background:var(--card);font-weight:700;font-size:16px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.num em{font-style:normal;color:var(--acc)}.num.on{border-color:var(--acc)}
+.dig{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;border:2px solid var(--line);background:var(--card);font-weight:700;margin:2px}.dig.on{background:var(--acc);border-color:var(--acc);color:#fff}
+button,.btn{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.pri{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:500}
+button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-within{outline:3px solid var(--acc);outline-offset:2px}
+input,select{font:16px Geist,sans-serif;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}
+.acc{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.err{color:var(--acc);font-size:14px;min-height:1.4em}
+.fila{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:5px 0;border-top:1px solid var(--line)}
+.br{display:grid;grid-template-columns:3.6em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:13px;font-variant-numeric:tabular-nums;padding:1px 0}
+.br:hover{background:var(--bg)}.bl{text-align:right;font-weight:500}.bv{color:var(--mut)}
+.bt{height:12px;position:relative}.bt i{position:absolute;inset:0 auto 0 0;background:var(--bar);border-radius:0 4px 4px 0}.br.top .bt i{background:var(--acc)}
+.bt .ex{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--mut);opacity:.6}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--card);border-bottom:1px solid var(--line);padding:28px 0 22px}
+header h1{font-size:clamp(30px,5vw,46px);font-weight:500;line-height:1.05;margin:0 0 .3em}
+</style>
+<header><div class="w">
+<h1>Gordo de Navidad: histórico y comprobador</h1>
+<p class="mut" style="margin:0">Todos los primeros premios del Sorteo de Navidad desde 1812, según el dossier oficial de Loterías y Apuestas del Estado.</p>
+<div class="acc" style="margin-top:14px">
+<span class="mut">Añadir un año:</span>
+<input id="addA" type="number" min="1812" max="2100" placeholder="Año" style="width:96px" aria-label="Año">
+<input id="addN" inputmode="numeric" maxlength="6" placeholder="Número" style="width:110px" aria-label="Número del Gordo">
+<button id="addB">Añadir</button>
+<button id="bajar" hidden>Guardar programa con los datos dentro</button>
+<button id="reset" hidden>Quitar años añadidos</button>
+</div>
+<p class="mut" id="estado" style="margin:8px 0 0"></p>
+</div></header>
+
+<section id="comp"><div class="w">
+<h2>Comprueba un número</h2>
+<div class="panel">
+<div class="acc"><input id="cN" inputmode="numeric" maxlength="6" placeholder="Ej. 72480" style="width:150px;font-size:22px;font-weight:700;text-align:center" aria-label="Número de 5 cifras"><button class="pri" id="cB">Comprobar</button><button id="cAz">Al azar</button></div>
+<div class="err" id="cErr"></div>
+<div id="cRes"></div>
+</div>
+</div></section>
+
+<style>
+.filt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:8px 18px;margin:6px 0 14px}
+.filt label{display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;font-size:15px;flex-wrap:wrap}
+.filt input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc);flex:none}
+.filt select,.filt input[type=number]{font-size:15px;padding:5px}
+</style>
+<section id="gen"><div class="w">
+<h2>Generador de números</h2>
+<div class="panel">
+<p class="mut" style="margin:0 0 6px">Marca las condiciones que quieras. Genera números al azar del 00000 al 99999 que las cumplan todas.</p>
+<div class="filt">
+<label><input type="checkbox" id="gTer">Terminación <select id="gTerV"><option value="top">de las 3 que más han salido</option><option value="low">de las 3 que menos han salido</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option></select></label>
+<label><input type="checkbox" id="gT2">Últimas 2 cifras <select id="gT2V"><option value="si">que ya hayan salido en un Gordo</option><option value="no">que nunca hayan salido</option></select></label>
+<label><input type="checkbox" id="gPar">Número <select id="gParV"><option value="0">par</option><option value="1">impar</option></select></label>
+<label><input type="checkbox" id="gDis">Cifras distintas: <select id="gDisV"><option>5</option><option>4</option><option>3</option><option>2</option></select></label>
+<label><input type="checkbox" id="gSum">Suma de cifras entre <input type="number" id="gSumA" value="18" min="0" max="45" style="width:60px"> y <input type="number" id="gSumB" value="27" min="0" max="45" style="width:60px"></label>
+<label><input type="checkbox" id="gRan">Entre <input type="number" id="gRanA" value="0" min="0" max="99999" style="width:84px"> y <input type="number" id="gRanB" value="99999" min="0" max="99999" style="width:84px"></label>
+<label><input type="checkbox" id="gNue" checked>Que nunca haya sido el Gordo</label>
+<label><input type="checkbox" id="gCap">Que no sea capicúa</label>
+</div>
+<div class="acc"><button class="pri" id="gB">Generar</button><span class="mut">Cuántos: <input type="number" id="gK" value="5" min="1" max="50" style="width:64px"></span></div>
+<div class="err" id="gErr"></div>
+<div id="gRes"></div>
+</div>
+</div></section>
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.kpi b{display:block;font-size:28px;font-weight:500;line-height:1.15}.kpi span{font-size:13px;color:var(--mut)}
+.heat td{text-align:center;font-size:13px}.heat td:first-child,.heat th:first-child{text-align:left}
+</style>
+<section id="an"><div class="w">
+<h2 id="tit">Estadísticas</h2>
+<div class="kpis" id="kpis"></div>
+
+<div class="dos">
+<div class="panel"><h3>Terminación (última cifra)</h3><p class="mut" style="margin:0 0 8px">Es también el reintegro del Gordo. La línea gris marca lo esperado por azar (10 %).</p><div id="ter"></div><p class="mut" id="terChi" style="margin:8px 0 0"></p></div>
+<div class="panel"><h3>Terminación en los últimos <input id="nU" type="number" min="1" max="100" value="10" style="width:64px;padding:4px 6px" aria-label="Años"> años</h3><div id="ult"></div></div>
+</div>
+
+<div class="dos" style="margin-top:16px">
+<div class="panel"><h3>Números que han tocado más de una vez</h3><div id="rep5"></div></div>
+<div class="panel"><h3>Últimas 4 y 3 cifras repetidas</h3><div id="rep43"></div></div>
+<div class="panel"><h3>Últimas 2 cifras que más han salido</h3><div id="rep2"></div></div>
+<div class="panel"><h3>Primera cifra</h3><div id="pri"></div><p class="mut" style="margin:8px 0 0">Ojo: hasta hace pocas décadas se emitían menos números (en el siglo XIX, muchos años no llegaban a 30.000), por eso abundan los que empiezan por 0, 1 y 2. Para comparar cifras con justicia, mejor la terminación.</p></div>
+</div>
+
+<div class="dos" style="margin-top:16px">
+<div class="panel"><h3>Tipo de número</h3><div id="tipo"></div></div>
+<div class="panel"><h3>¿Cuántas cifras distintas tiene?</h3><div id="dis"></div></div>
+<div class="panel"><h3>Suma de las 5 cifras</h3><div id="sum"></div></div>
+<div class="panel"><h3>Por siglos</h3><div class="scroll" id="sig"></div></div>
+</div>
+
+<div class="panel" style="margin-top:16px"><h3>Cada cifra en cada posición</h3><p class="mut" style="margin:0 0 8px">Veces que aparece cada cifra en cada posición del número. Más oscuro, más veces.</p><div class="scroll" id="pos"></div></div>
+
+<div class="panel" style="margin-top:16px"><h3>Todos los Gordos</h3>
+<div class="acc" style="margin-bottom:8px"><input id="fil" placeholder="Filtrar: acaba en… (ej. 5, 85, 297)" style="width:280px" aria-label="Filtrar por terminación"><span class="mut" id="filN"></span></div>
+<div id="todos" style="display:flex;flex-wrap:wrap;gap:2px 10px"></div></div>
+<p class="mut" style="margin-top:18px">Cada sorteo es independiente: todos los números tienen la misma probabilidad (1 entre 100.000) y que una terminación haya salido mucho no la hace más probable el año siguiente.</p>
+</div></section>
+
+<script>
+{
+const PLANTILLA='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
+const KEY='navidad_extra_v1';
+const $=id=>document.getElementById(id);
+let enMarco=true;try{enMarco=window.self!==window.top}catch(e){}
+let BASE=[];try{BASE=JSON.parse($('datos').textContent)}catch(e){}
+let EXTRA=[];try{EXTRA=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+let D=[];
+const num=x=>x.toLocaleString('es-ES');
+const pct=x=>(x*100).toLocaleString('es-ES',{maximumFractionDigits:1})+' %';
+const pctF=x=>x>0&&x<0.01?(x*100).toLocaleString('es-ES',{maximumSignificantDigits:2})+' %':pct(x);
+const p5=n=>String(n).padStart(5,'0');
+const fmtN=n=>n.slice(0,2)+'.'+n.slice(2);
+const caja=(n,k=0,cls='')=>{const s=fmtN(n);if(!k)return `<span class="num ${cls}">${s}</span>`;const L=s.length;return `<span class="num ${cls}">${s.slice(0,L-k-(k>3?1:0))}<em>${s.slice(L-k-(k>3?1:0))}</em></span>`};
+const bars=(items,max,ex,top)=>items.map(([l,v,t])=>`<div class="br${top&&top.has(l)?' top':''}" title="${t||''}"><span class="bl">${l}</span><span class="bt"><i style="width:${(max?v/max*100:0).toFixed(1)}%"></i>${ex!=null?`<span class="ex" style="left:${(ex/max*100).toFixed(1)}%"></span>`:''}</span><span class="bv">${num(v)}</span></div>`).join('');
+const limpiar=s=>{const d=String(s||'').replace(/\D/g,'');return d.length>=1&&d.length<=5?p5(d):null};
+const dsum=n=>[...n].reduce((s,c)=>s+ +c,0);
+const ndis=n=>new Set(n).size;
+const capi=n=>n===[...n].reverse().join('');
+
+// distribuciones teóricas sobre los 100.000 números
+const TD=Array(6).fill(0),TS=Array(46).fill(0);let TC=0;
+for(let i=0;i<100000;i++){const n=p5(i);TD[ndis(n)]++;TS[dsum(n)]++;if(capi(n))TC++}
+
+function unir(){const m=new Map();BASE.concat(EXTRA).forEach(([a,n])=>m.set(a+'|'+n,[a,n]));D=[...m.values()].sort((x,y)=>x[0]-y[0])}
+function guardar(){try{localStorage.setItem(KEY,JSON.stringify(EXTRA))}catch(e){}}
+
+$('addB').addEventListener('click',()=>{const a=parseInt($('addA').value,10),n=limpiar($('addN').value);
+ if(!(a>=1812&&a<=2100)||!n){$('estado').textContent='Pon un año y un número de hasta 5 cifras.';return}
+ if(D.some(([y,m])=>y===a&&m===n)){$('estado').textContent='Ese año y número ya están.';return}
+ EXTRA.push([a,n]);guardar();unir();pintar();$('estado').textContent=`Añadido ${a}: ${fmtN(n)}.`;$('addA').value='';$('addN').value=''});
+$('reset').addEventListener('click',()=>{EXTRA=[];guardar();unir();pintar();$('estado').textContent='Años añadidos quitados.'});
+$('bajar').addEventListener('click',()=>{
+ const html=PLANTILLA.replace(/(<script id="datos" type="application\/json">)[\s\S]*?(<\/script>)/,(m,a,b)=>a+JSON.stringify(D)+b);
+ const url=URL.createObjectURL(new Blob([html],{type:'text/html'}));const el=document.createElement('a');el.href=url;el.download='Gordo de Navidad '+D[D.length-1][0]+'.html';document.body.appendChild(el);el.click();el.remove();setTimeout(()=>URL.revokeObjectURL(url),5000)});
+
+let T=Array(10).fill(0),C2=new Map();
+function pintar(){
+ const N=D.length,ult=D[N-1];
+ $('bajar').hidden=enMarco||!EXTRA.length;$('reset').hidden=!EXTRA.length;
+ if(!$('estado').textContent)$('estado').textContent=`${N} primeros premios guardados, de ${D[0][0]} a ${ult[0]}.${EXTRA.length?' Incluye '+EXTRA.length+' añadido(s) por ti.':''}`;
+ T=Array(10).fill(0);D.forEach(([,n])=>T[+n[4]]++);
+ const ordT=[...Array(10).keys()].sort((a,b)=>T[b]-T[a]||a-b);
+ const cnt=(k)=>{const m=new Map();D.forEach(([a,n])=>{const s=n.slice(5-k);(m.get(s)||m.set(s,[]).get(s)).push([a,n])});return m};
+ const M5=cnt(5),M4=cnt(4),M3=cnt(3);C2=cnt(2);
+ const r5=[...M5.values()].filter(v=>v.length>1);
+ $('tit').textContent=`${N} Gordos de Navidad, de ${D[0][0]} a ${ult[0]}`;
+ $('kpis').innerHTML=[[`…${ordT[0]} (${T[ordT[0]]})`,'terminación que más ha salido'],[`…${ordT[9]} (${T[ordT[9]]})`,'terminación que menos ha salido'],[r5.length,'números que han tocado dos veces'],[`${ult[0]}: ${fmtN(ult[1])}`,'último Gordo']].map(([b,s])=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join('');
+ const top3=new Set(ordT.slice(0,3));
+ $('ter').innerHTML=bars([...Array(10).keys()].map(d=>[d,T[d],`Terminación ${d}: ${T[d]} veces (${pct(T[d]/N)})`]),Math.max(...T),N/10,top3);
+ const e=N/10,chi=T.reduce((s,v)=>s+(v-e)**2/e,0);
+ $('terChi').textContent=`Prueba de azar (chi-cuadrado): ${chi.toLocaleString('es-ES',{maximumFractionDigits:1})} con 9 grados de libertad. ${chi<16.92?'Por debajo de 16,9: el reparto entra dentro de lo normal por azar.':'Por encima de 16,9: el reparto es más desigual de lo habitual por puro azar (le pasa a 1 de cada 20 series al azar o menos), aunque con solo '+N+' sorteos un par de cifras tiran mucho del resultado.'} Lo esperado por terminación es ${e.toLocaleString('es-ES',{maximumFractionDigits:1})}.`;
+ pintarUlt();
+ $('rep5').innerHTML=r5.length?r5.map(v=>`<div class="fila">${caja(v[0][1],5,'on')}<span class="mut">${v.map(x=>x[0]).join(' y ')}</span></div>`).join('')+`<p class="mut" style="margin:8px 0 0">Con ${N} sorteos y números de 5 cifras, la probabilidad de que se repitiera alguno era de alrededor del ${pct(1-Math.exp(-N*(N-1)/2/60000))} (calculado como si hubiera unos 60.000 números de media en juego).</p>`:'<p>Ninguno se ha repetido.</p>';
+ const r4=[...M4.values()].filter(v=>v.length>1).sort((a,b)=>b.length-a.length),r3=[...M3.values()].filter(v=>v.length>1).sort((a,b)=>b.length-a.length);
+ const fl=(v,k)=>`<div class="fila">${v.map(x=>caja(x[1],k)).join('')}<span class="mut">${v.map(x=>x[0]).join(' · ')}</span></div>`;
+ $('rep43').innerHTML=`<p style="margin:0 0 4px"><b>Últimas 4 cifras (${r4.length})</b></p>${r4.map(v=>fl(v,4)).join('')}<p style="margin:12px 0 4px"><b>Últimas 3 cifras repetidas 3 veces o más</b></p>${r3.filter(v=>v.length>=3).map(v=>fl(v,3)).join('')||'<p class="mut">Ninguna.</p>'}<p class="mut" style="margin:8px 0 0">Hay ${r3.length} terminaciones de 3 cifras que han salido 2 veces o más.</p>`;
+ const o2=[...C2.entries()].sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
+ $('rep2').innerHTML=o2.slice(0,10).map(([s,v])=>`<div class="fila"><span class="num on" style="min-width:52px">${s}</span><b>${v.length} veces</b><span class="mut">${v.map(x=>x[0]).join(', ')}</span></div>`).join('')+`<p class="mut" style="margin:8px 0 0">De las 100 terminaciones de 2 cifras posibles, han salido ${C2.size}; ${100-C2.size} no han salido nunca${C2.size<100?': '+[...Array(100).keys()].map(i=>String(i).padStart(2,'0')).filter(s=>!C2.has(s)).join(', '):''}.</p>`;
+ const P=Array(10).fill(0);D.forEach(([,n])=>P[+n[0]]++);
+ $('pri').innerHTML=bars([...Array(10).keys()].map(d=>[d+'xxxx',P[d],`Empiezan por ${d}: ${P[d]}`]),Math.max(...P));
+ const par=D.filter(([,n])=>+n[4]%2===0).length,cap=D.filter(([,n])=>capi(n)),bajos=D.filter(([,n])=>+n<50000).length;
+ $('tipo').innerHTML=`<table><thead><tr><th></th><th>Teórico</th><th>Real</th><th>Gordos</th></tr></thead><tbody>
+ <tr><td>Pares</td><td>50 %</td><td>${pct(par/N)}</td><td>${par}</td></tr><tr><td>Impares</td><td>50 %</td><td>${pct(1-par/N)}</td><td>${N-par}</td></tr>
+ <tr><td>Capicúas</td><td>${pctF(TC/1e5)}</td><td>${pct(cap.length/N)}</td><td>${cap.length}</td></tr>
+ <tr><td>Por debajo de 50.000</td><td>—</td><td>${pct(bajos/N)}</td><td>${bajos}</td></tr></tbody></table>
+ <p class="mut" style="margin:8px 0 0">${cap.length?'Capicúas: '+cap.map(([a,n])=>fmtN(n)+' ('+a+')').join(', ')+'.':'Nunca ha tocado un capicúa.'}</p>`;
+ const DD=Array(6).fill(0);D.forEach(([,n])=>DD[ndis(n)]++);
+ $('dis').innerHTML=`<table><thead><tr><th>Cifras distintas</th><th>Teórico</th><th>Real</th><th>Gordos</th></tr></thead><tbody>${[5,4,3,2,1].map(k=>`<tr><td>${k}${k===5?' (todas distintas)':k===1?' (todas iguales)':''}</td><td>${pctF(TD[k]/1e5)}</td><td>${pct(DD[k]/N)}</td><td>${DD[k]}</td></tr>`).join('')}</tbody></table><p class="mut" style="margin:8px 0 0">Lo más habitual es que tenga una cifra repetida, es decir, 4 cifras distintas (como 72.897, con el 7 repetido). El de 2023, 88.008, solo tiene dos.</p>`;
+ const SU={};D.forEach(([,n])=>{const k=Math.floor(dsum(n)/5)*5;SU[k]=(SU[k]||0)+1});
+ const sk=[];for(let k=0;k<=45;k+=5)sk.push(k);
+ $('sum').innerHTML=bars(sk.map(k=>{const t=TS.slice(k,k+5).reduce((a,b)=>a+b,0)/1e5;return [`${k}–${k+4}`,SU[k]||0,`Suma ${k}–${k+4}: ${SU[k]||0} Gordos (${pct((SU[k]||0)/N)}); teórico ${pct(t)}`]}),Math.max(...Object.values(SU)))+`<p class="mut" style="margin:8px 0 0">La suma media esperada es 22,5. La de los Gordos: ${(D.reduce((s,[,n])=>s+dsum(n),0)/N).toLocaleString('es-ES',{maximumFractionDigits:1})} (algo más baja porque antes los números eran más pequeños).</p>`;
+ const sig={};D.forEach(([a,n])=>{const s=Math.floor(a/100)+1;(sig[s]||(sig[s]=[])).push(n)});
+ const rom={19:'XIX',20:'XX',21:'XXI'};
+ $('sig').innerHTML=`<table><thead><tr><th>Siglo</th><th>Gordos</th><th>Número más alto</th><th>Terminación más salida</th></tr></thead><tbody>${Object.keys(sig).map(s=>{const v=sig[s],t=Array(10).fill(0);v.forEach(n=>t[+n[4]]++);const m=Math.max(...t);return `<tr><td>${rom[s]||s}</td><td>${v.length}</td><td>${fmtN(v.reduce((a,b)=>a>b?a:b))}</td><td>${[...Array(10).keys()].filter(d=>t[d]===m).join(', ')} (${m})</td></tr>`}).join('')}</tbody></table>`;
+ const PO=[...Array(5)].map(()=>Array(10).fill(0));D.forEach(([,n])=>[...n].forEach((c,i)=>PO[i][+c]++));const mx=Math.max(...PO.flat());
+ const nom=['1ª (decenas de millar)','2ª (millares)','3ª (centenas)','4ª (decenas)','5ª (unidades)'];
+ $('pos').innerHTML=`<table class="heat"><thead><tr><th>Posición</th>${[...Array(10).keys()].map(d=>`<th style="text-align:center">${d}</th>`).join('')}</tr></thead><tbody>${PO.map((r,i)=>`<tr><td>${nom[i]}</td>${r.map(v=>`<td style="background:color-mix(in srgb,var(--acc) ${Math.round(v/mx*80)}%,transparent);${v/mx>.5?'color:#fff;':''}">${v}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+ pintarTodos();
+}
+function pintarUlt(){
+ const N=D.length;let k=parseInt($('nU').value,10);if(!(k>=1))k=10;k=Math.min(k,N);
+ const U=D.slice(-k),cu=Array(10).fill(0);U.forEach(([,n])=>cu[+n[4]]++);const no=[...Array(10).keys()].filter(d=>!cu[d]);
+ const lastY=Array(10).fill(null);D.forEach(([a,n])=>lastY[+n[4]]=a);
+ $('ult').innerHTML=`<div>${[...Array(10).keys()].map(d=>`<span class="dig${cu[d]?' on':''}" title="${cu[d]} veces">${d}</span>`).join('')}</div>
+ <p style="margin:10px 0 4px"><b>${no.length?'Faltan por salir: '+no.join(', '):'Han salido las 10 terminaciones.'}</b></p>
+ <p class="mut" style="margin:0 0 8px">${no.map(d=>`${d}: última vez en ${lastY[d]??'nunca'}`).join(' · ')}</p>
+ ${U.slice().reverse().map(([a,n])=>`<div class="fila"><span class="mut" style="width:44px">${a}</span>${caja(n,1)}</div>`).join('')}
+ <p class="mut" style="margin:8px 0 0">Por azar, en ${k} años se espera que falten unas ${(10*0.9**k).toLocaleString('es-ES',{maximumFractionDigits:1})} terminaciones.</p>`}
+function pintarTodos(){const f=($('fil').value||'').replace(/\D/g,'');const L=D.filter(([,n])=>!f||n.endsWith(f));
+ $('filN').textContent=f?`${L.length} Gordos acaban en ${f}`:'';
+ $('todos').innerHTML=L.slice().reverse().map(([a,n])=>`<span style="display:inline-flex;align-items:center;gap:4px"><span class="mut" style="font-size:12px">${a}</span>${caja(n,f.length)}</span>`).join('')}
+$('nU').addEventListener('input',pintarUlt);$('fil').addEventListener('input',pintarTodos);
+
+// comprobador
+function comprobar(){
+ $('cErr').textContent='';const n=limpiar($('cN').value);if(!n){$('cErr').textContent='Pon un número de hasta 5 cifras.';return}
+ const N=D.length,ex=D.filter(([,m])=>m===n);
+ const por=k=>D.filter(([,m])=>m.slice(5-k)===n.slice(5-k));
+ const v=+n,cerca=D.map(([a,m])=>[a,m,Math.abs(+m-v)]).filter(x=>x[2]>0).sort((a,b)=>a[2]-b[2]).slice(0,5);
+ const ver=ex.length?`¡Este número ya fue el Gordo en ${ex.map(x=>x[0]).join(' y ')}!`:por(4).length?'Nunca ha sido el Gordo, pero sus 4 últimas cifras sí han salido.':por(3).length?'Nunca ha sido el Gordo; sus 3 últimas cifras sí han salido.':'Nunca ha sido el Gordo.';
+ const linea=(k,l)=>{const r=por(k);return `<div class="fila"><b style="width:190px">${l}</b><span>${r.length} ${r.length===1?'vez':'veces'}</span>${k>=2?r.slice(-8).reverse().map(([a,m])=>`<span class="mut">${a}</span>${caja(m,k)}`).join(''):''}</div>`};
+ $('cRes').innerHTML=`<p style="font-size:19px;font-weight:500;margin:8px 0">${ver}</p>${caja(n,0,'on')}
+ <div style="margin-top:10px">${linea(4,'Acaban en '+n.slice(1))}${linea(3,'Acaban en '+n.slice(2))}${linea(2,'Acaban en '+n.slice(3))}${linea(1,'Acaban en '+n[4])}</div>
+ <p style="margin:12px 0 4px"><b>Los Gordos más cercanos a tu número</b></p>${cerca.map(([a,m,d])=>`<div class="fila"><span class="mut" style="width:44px">${a}</span>${caja(m)}<span class="mut">a ${num(d)} de distancia</span></div>`).join('')}
+ <p class="mut" style="margin:8px 0 0">Datos curiosos de tu número: ${ndis(n)} cifras distintas, suma de cifras ${dsum(n)}, ${+n[4]%2?'impar':'par'}${capi(n)?', capicúa':''}. La terminación ${n[4]} ha sido la del Gordo ${T[+n[4]]} veces (${pct(T[+n[4]]/N)}).</p>`}
+$('cB').addEventListener('click',comprobar);$('cN').addEventListener('keydown',e=>{if(e.key==='Enter')comprobar()});
+$('cAz').addEventListener('click',()=>{$('cN').value=p5(Math.floor(Math.random()*1e5));comprobar()});
+
+// generador
+$('gB').addEventListener('click',()=>{
+ $('gErr').textContent='';const g=id=>$(id).checked;
+ const ordT=[...Array(10).keys()].sort((a,b)=>T[b]-T[a]||a-b);
+ let ters=null;if(g('gTer')){const v=$('gTerV').value;ters=new Set(v==='top'?ordT.slice(0,3):v==='low'?ordT.slice(-3):[+v])}
+ const t2=g('gT2')?$('gT2V').value:null,par=g('gPar')?+$('gParV').value:null,dis=g('gDis')?+$('gDisV').value:null;
+ const sA=g('gSum')?+$('gSumA').value:null,sB=g('gSum')?+$('gSumB').value:null,rA=g('gRan')?+$('gRanA').value:null,rB=g('gRan')?+$('gRanB').value:null;
+ if(sA!=null&&!(sA<=sB)){$('gErr').textContent='Revisa el rango de la suma.';return}
+ if(rA!=null&&!(rA<=rB)){$('gErr').textContent='Revisa el rango de números.';return}
+ const nue=g('gNue'),nocap=g('gCap'),hechos=new Set(D.map(x=>x[1]));
+ const ok=(n,self)=>{const u=+n[4];if(ters&&!ters.has(u))return false;if(par!=null&&u%2!==par)return false;
+  if(t2){const c=C2.get(n.slice(3));const veces=c?c.length-(self?1:0):0;if(t2==='si'?veces<1:veces>0)return false}
+  if(dis!=null&&ndis(n)!==dis)return false;if(sA!=null){const s=dsum(n);if(s<sA||s>sB)return false}
+  if(rA!=null&&(+n<rA||+n>rB))return false;if(nocap&&capi(n))return false;return true};
+ const K=Math.min(Math.max(parseInt($('gK').value,10)||5,1),50),sel=[];let c=0;
+ for(let i=0;i<100000;i++){const n=p5(i);if(!ok(n,false))continue;if(nue&&hechos.has(n))continue;c++;if(sel.length<K)sel.push(n);else{const r=Math.floor(Math.random()*c);if(r<K)sel[r]=n}}
+ const hOk=D.filter(([,n])=>ok(n,true)).length;
+ if(!c){$('gRes').innerHTML='<p>Ningún número cumple todas las condiciones. Quita alguna.</p>';return}
+ sel.sort(()=>Math.random()-.5);
+ $('gRes').innerHTML=`<p style="font-size:19px;font-weight:500;margin:8px 0">${num(c)} números cumplen las condiciones (${pctF(c/1e5)} de los 100.000).</p>
+ <p class="mut" style="margin:0 0 6px">Entre los ${D.length} Gordos, el ${pct(hOk/D.length)} las habría cumplido${t2?' (para las últimas 2 cifras, comparando cada Gordo con los demás)':''}.</p>
+ ${sel.map(n=>`<div class="fila">${caja(n,0,'on')}<span class="mut">termina en ${n[4]} · suma ${dsum(n)} · ${ndis(n)} cifras distintas</span><button data-n="${n}" style="min-height:36px;font-size:14px">Comprobar</button></div>`).join('')}
+ <p class="mut" style="margin:10px 0 0">Si los dos porcentajes se parecen, las condiciones no dan ventaja: cada número sigue teniendo 1 posibilidad entre 100.000.</p>`});
+$('gRes').addEventListener('click',e=>{const b=e.target.closest('button[data-n]');if(!b)return;$('cN').value=b.dataset.n;comprobar();$('comp').scrollIntoView({behavior:'smooth'})});
+
+unir();pintar();
+}
+</script>
+</body>
+</html>
